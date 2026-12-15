@@ -274,7 +274,7 @@ export async function multiTurnWithMocks(
   ];
 
   const result = await generateText({
-    model: openai(data.config?.model ?? "gpt-5-mini"),
+    model: openai(data.config?.model ?? "gpt-6.1-terra"),
     messages,
     tools,
     stopWhen: stepCountIs(data.config?.maxSteps ?? 20),

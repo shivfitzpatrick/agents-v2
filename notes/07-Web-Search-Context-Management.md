@@ -355,7 +355,7 @@ And the compaction function:
 ```typescript
 export async function compactConversation(
   messages: ModelMessage[],
-  model: string = "gpt-5-mini",
+  model: string = "gpt-6.1-terra",
 ): Promise<ModelMessage[]> {
   // Filter out system messages - they're handled separately
   const conversationMessages = messages.filter((m) => m.role !== "system");

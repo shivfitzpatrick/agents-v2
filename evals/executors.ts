@@ -61,7 +61,7 @@ export const singleTurnExecutor = async (data: EvalData) => {
   }
 
   const {text, toolCalls} = await generateText({
-    model: openai(data.config?.model ?? 'gpt-5-mini'),
+    model: openai(data.config?.model ?? 'gpt-6.1-terra'),
     messages,
     tools,
     stopWhen: stepCountIs(1),

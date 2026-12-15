@@ -8,7 +8,7 @@ import {SYSTEM_PROMPT} from './system/prompt.ts';
 import type {AgentCallbacks, ToolCallInfo, TokenUsageInfo} from '../types.ts';
 import { filterCompatibleMessages } from './system/filterMessages.ts';
 
-const MODEL_NAME = 'gpt-5-mini';
+const MODEL_NAME = 'gpt-6.1-terra';
 
 Laminar.initialize({
   projectApiKey: process.env.LMNR_PROJECT_API_KEY,

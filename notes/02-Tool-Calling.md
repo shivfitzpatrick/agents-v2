@@ -138,7 +138,7 @@ import { SYSTEM_PROMPT } from "./system/prompt.ts";
 
 import type { AgentCallbacks } from "../types.ts";
 
-const MODEL_NAME = "gpt-5-mini";
+const MODEL_NAME = "gpt-6.1-terra";
 
 export async function runAgent(
   userMessage: string,

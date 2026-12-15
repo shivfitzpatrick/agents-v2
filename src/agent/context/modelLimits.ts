@@ -15,7 +15,7 @@ const MODEL_LIMITS: Record<string, ModelLimits> = {
     outputLimit: 128000,
     contextWindow: 400000,
   },
-  "gpt-5-mini": {
+  "gpt-6.1-terra": {
     inputLimit: 272000,
     outputLimit: 128000,
     contextWindow: 400000,
@@ -34,7 +34,7 @@ const DEFAULT_LIMITS: ModelLimits = {
 /**
  * Get token limits for a specific model.
  * Falls back to default limits if model not found.
- * Matches GPT-5 variants (gpt-5, gpt-5-mini, etc.)
+ * Matches GPT-5 variants (gpt-5, gpt-6.1-terra, etc.)
  */
 export function getModelLimits(model: string): ModelLimits {
   // Direct match
