@@ -70,6 +70,8 @@ export async function runAgent (
       }
     }
 
+    fullResponse += currentText;
+
     if (streamError && !currentText) {
       fullResponse = "Sorry about that! I'm working on it";
       callbacks.onToken(fullResponse);
@@ -98,7 +100,7 @@ export async function runAgent (
 	  type: 'tool-result',
 	  toolCallId: tc.toolCallId,
 	  toolName: tc.toolName,
-	  output: { type: 'text', value: 'result' },
+	  output: { type: 'text', value: result },
 	}]
       });
     }
